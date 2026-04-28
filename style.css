@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Red Hat Text", sans-serif;
+}
+
+.container {
+    overflow: hidden;
+    padding-left: 100px;
+    padding-top: 20px;
+}
+
+.images {
+    width: 200px;
+    border-radius: 5px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.card .we {
+    margin-top: 20px;
+    color: hsl(14, 25%, 72%);
+}
+
+.cart {
+    width: 15px;
+}
+
+.card .cart1 {
+    position: absolute;
+    top: 278px;
+    left: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50px;
+    gap: 5px;
+    font-size: 11px;
+    padding: 8px;
+    width: 130px;
+}
+
+.card .cart1:hover {
+    color: hsl(14, 86%, 42%);
+    border: 1px solid hsl(14, 86%, 42%);
+}
+
+.price {
+    color: hsl(14, 86%, 42%);
+}
+
+.general {
+    display: flex;
+    gap: 30px;
+}
+
+.card .cart2 {
+    position: absolute;
+    top: 278px;
+    left: 370px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50px;
+    gap: 5px;
+    font-size: 11px;
+    padding: 8px;
+    width: 130px;
+}
+
+.card .cart2:hover {
+    color: hsl(14, 86%, 42%);
+    border: 1px solid hsl(14, 86%, 42%);
+}
+
+.card .cart3 {
+    position: absolute;
+    top: 278px;
+    left: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50px;
+    gap: 5px;
+    font-size: 11px;
+    padding: 8px;
+    width: 130px;
+}
+
+.card .cart3:hover {
+    color: hsl(14, 86%, 42%);
+    border: 1px solid hsl(14, 86%, 42%);
+}
+
+.copy1 {
+    margin-top: 30px;
+}
+
+.copy2 {
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.card .cart4 {
+    position: absolute;
+    top: 600px;
+    left: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50px;
+    gap: 5px;
+    font-size: 11px;
+    padding: 8px;
+    width: 130px;
+}
+
+.card .cart4:hover {
+    color: hsl(14, 86%, 42%);
+    border: 1px solid hsl(14, 86%, 42%);
+}
+
+.card .cart5 {
+    position: absolute;
+    top: 600px;
+    left: 370px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50px;
+    gap: 5px;
+    font-size: 11px;
+    padding: 8px;
+    width: 130px;
+}
+
+.card .cart5:hover {
+    color: hsl(14, 86%, 42%);
+    border: 1px solid hsl(14, 86%, 42%);
+}
+
+.card .cart6 {
+    position: absolute;
+    top: 600px;
+    left: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50px;
+    gap: 5px;
+    font-size: 11px;
+    padding: 8px;
+    width: 130px;
+}
+
+.card .cart6:hover {
+    color: hsl(14, 86%, 42%);
+    border: 1px solid hsl(14, 86%, 42%);
+}
+
+.card .cart7 {
+    position: absolute;
+    top: 920px;
+    left: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50px;
+    gap: 5px;
+    font-size: 11px;
+    padding: 8px;
+    width: 130px;
+}
+
+.card .cart7:hover {
+    color: hsl(14, 86%, 42%);
+    border: 1px solid hsl(14, 86%, 42%);
+}
+
+.card .cart8 {
+    position: absolute;
+    top: 920px;
+    left: 370px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50px;
+    gap: 5px;
+    font-size: 11px;
+    padding: 8px;
+    width: 130px;
+}
+
+.card .cart8:hover {
+    color: hsl(14, 86%, 42%);
+    border: 1px solid hsl(14, 86%, 42%);
+}
+
+.card .cart9 {
+    position: absolute;
+    top: 920px;
+    left: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50px;
+    gap: 5px;
+    font-size: 11px;
+    padding: 8px;
+    width: 130px;
+}
+
+.card .cart9:hover {
+    color: hsl(14, 86%, 42%);
+    border: 1px solid hsl(14, 86%, 42%);
+}
